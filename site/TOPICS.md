@@ -17,14 +17,7 @@ Articles live in `site/articles/YYYY-MM-DD-slug.md`. Future-dated files are held
 ## Backlog (pick in order, mark done by deleting the line)
 ### Dark-room reading
 ### Fine-print fixes
-- How to read hardware and screw packaging in the store aisle
-- How to read the date and tire info on a tire sidewall
-- How to read fine print in a contract or terms page on your phone (not legal advice; ask a professional)
-- How to read the tiny instructions on frozen food boxes
 ### TV & screens
-- How to read a streaming menu or channel guide from the couch
-- How to read a thermostat or oven display from across the kitchen
-- How to read a departures board or menu board at a distance
 ### Phone tips
 - Camera tricks for sharper zoomed text: tap to focus, lock exposure, use both hands
 - Android settings that make everything bigger: font size and display size
