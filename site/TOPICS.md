@@ -19,14 +19,7 @@ Articles live in `site/articles/YYYY-MM-DD-slug.md`. Future-dated files are held
 ### Fine-print fixes
 ### TV & screens
 ### Phone tips
-- Camera tricks for sharper zoomed text: tap to focus, lock exposure, use both hands
-- Android settings that make everything bigger: font size and display size
-- How to use Android's built-in magnification (verify the exact menu path before writing)
-- Does using the flashlight drain your battery fast?
-- Why a phone case or finger over the lens ruins zoomed shots
 ### Start here
-- Gen X and small print: why we're the first to hold menus at arm's length
-- Where to keep reading glasses so you never lose them
 - Reading glasses vs. a magnifier: which to keep in the glove box
 - 7 places small print wins every time, and the fix for each
 ### Comparisons
