@@ -20,8 +20,4 @@ Articles live in `site/articles/YYYY-MM-DD-slug.md`. Future-dated files are held
 ### TV & screens
 ### Phone tips
 ### Start here
-- Reading glasses vs. a magnifier: which to keep in the glove box
-- 7 places small print wins every time, and the fix for each
 ### Comparisons
-- Camera zoom vs. digital magnifier vs. a handheld magnifying glass
-- Free magnifier apps: what to look for before you install one
